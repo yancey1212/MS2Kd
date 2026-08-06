@@ -1,0 +1,18 @@
+{
+  "model_type": "catboost",
+  "best_test_metrics": {
+    "RMSE": 0.62390657990675,
+    "R2": 0.8134112987223919,
+    "MAE": 0.45251537155056,
+    "seed": 43
+  },
+  "best_seed": 43,
+  "best_run": 1,
+  "params": {
+    "iterations": 162,
+    "depth": 3,
+    "learning_rate": 0.19030368381735815,
+    "l2_leaf_reg": 0.2537815508265665,
+    "border_count": 190
+  }
+}
