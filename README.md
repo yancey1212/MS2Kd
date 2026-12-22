@@ -1,8 +1,7 @@
-MS2Kd Predictor v1.2.0
-======================
+MS2Kd Predictor
 
 Purpose
--------
+
 MS2Kd Predictor is a single-spectrum desktop application for estimating the
 adsorption coefficient (Kd) of a compound on microplastics directly from an
 MS/MS spectrum. 
